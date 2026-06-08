@@ -1,0 +1,602 @@
+[
+{
+"id": 1,
+"case": "CASE 01",
+"question": "Bạn phát hiện sai lệch trong báo cáo doanh thu.",
+"options": {
+"A": "Chọn phương án có vẻ được đánh giá cao nhất.",
+"B": "Quy trách nhiệm ngay cho người lập báo cáo.",
+"C": "Tin vào kinh nghiệm của bản thân hơn dữ liệu.",
+"D": "Kiểm tra lại dữ liệu nguồn.",
+"E": "Xem xét toàn bộ quy trình tạo báo cáo."
+}
+},
+{
+"id": 2,
+"case": "CASE 02",
+"question": "Một khách hàng phàn nàn sản phẩm bị lỗi.",
+"options": {
+"A": "Trả lời theo điều khách hàng muốn nghe.",
+"B": "Phản ứng ngay để bảo vệ công ty.",
+"C": "Tin vào nhận định ban đầu của mình.",
+"D": "Thu thập dữ liệu trước khi kết luận.",
+"E": "Đánh giá chuỗi nguyên nhân từ sản xuất đến giao hàng."
+}
+},
+{
+"id": 3,
+"case": "CASE 03",
+"question": "CEO đưa ra ý kiến trái ngược với dữ liệu bạn có.",
+"options": {
+"A": "Đồng ý để tạo ấn tượng tốt.",
+"B": "Tin CEO vì CEO là lãnh đạo.",
+"C": "Tin kinh nghiệm cá nhân hơn dữ liệu.",
+"D": "Đối chiếu dữ liệu trước khi quyết định.",
+"E": "Đánh giá ảnh hưởng của quyết định tới toàn hệ thống."
+}
+},
+{
+"id": 4,
+"case": "CASE 04",
+"question": "Bạn đọc được một tin tức gây sốc trên mạng.",
+"options": {
+"A": "Chia sẻ vì nhiều người đang chia sẻ.",
+"B": "Phản ứng ngay.",
+"C": "Tin vì phù hợp với quan điểm của mình.",
+"D": "Kiểm tra nguồn tin.",
+"E": "Phân tích mục đích và tác động của thông tin."
+}
+},
+{
+"id": 5,
+"case": "CASE 05",
+"question": "Một nhân viên liên tục đi trễ.",
+"options": {
+"A": "Chọn cách xử lý mà công ty thường mong muốn.",
+"B": "Khiển trách ngay.",
+"C": "Tin rằng nhân viên thiếu trách nhiệm.",
+"D": "Tìm hiểu nguyên nhân thực tế.",
+"E": "Kiểm tra yếu tố hệ thống gây ra tình trạng này."
+}
+},
+{
+"id": 6,
+"case": "CASE 06",
+"question": "Nhà cung cấp tăng giá đột ngột.",
+"options": {
+"A": "Chọn phương án an toàn nhất cho bản thân.",
+"B": "Phản ứng mạnh vì cảm thấy bị ép giá.",
+"C": "Tin rằng họ đang lợi dụng tình hình.",
+"D": "Phân tích dữ liệu thị trường.",
+"E": "Đánh giá tác động lên chuỗi cung ứng."
+}
+},
+{
+"id": 7,
+"case": "CASE 07",
+"question": "Một đồng nghiệp phê bình công việc của bạn.",
+"options": {
+"A": "Trả lời theo cách tạo hình ảnh tốt.",
+"B": "Phản ứng tự vệ ngay.",
+"C": "Cho rằng người đó có ác ý.",
+"D": "Kiểm tra tính chính xác của góp ý.",
+"E": "Phân tích nguyên nhân gốc của vấn đề."
+}
+},
+{
+"id": 8,
+"case": "CASE 08",
+"question": "Doanh số tháng này giảm.",
+"options": {
+"A": "Chọn câu trả lời có vẻ chuyên nghiệp.",
+"B": "Lo lắng và yêu cầu xử lý ngay.",
+"C": "Tin rằng thị trường đang xấu.",
+"D": "Phân tích số liệu doanh thu.",
+"E": "Đánh giá toàn bộ mô hình kinh doanh."
+}
+},
+{
+"id": 9,
+"case": "CASE 09",
+"question": "Một khách hàng lớn đe dọa hủy hợp đồng.",
+"options": {
+"A": "Nói điều họ muốn nghe.",
+"B": "Phản ứng theo áp lực.",
+"C": "Tin rằng khách hàng đang gây sức ép.",
+"D": "Thu thập dữ liệu trước.",
+"E": "Đánh giá tác động tới hệ sinh thái khách hàng."
+}
+},
+{
+"id": 10,
+"case": "CASE 10",
+"question": "Xuất hiện lỗi trong dây chuyền sản xuất.",
+"options": {
+"A": "Chọn phương án được cho là đúng nhất.",
+"B": "Dừng ngay hoạt động.",
+"C": "Tin vào kinh nghiệm xử lý cũ.",
+"D": "Kiểm tra dữ liệu lỗi.",
+"E": "Đánh giá toàn bộ lifecycle sản xuất."
+}
+},
+{
+"id": 11,
+"case": "CASE 11",
+"question": "Bạn nhận được email tố cáo nội bộ ẩn danh.",
+"options": {
+"A": "Chọn cách xử lý mà lãnh đạo muốn thấy.",
+"B": "Tin ngay và phản ứng tức thì.",
+"C": "Tin vì nội dung phù hợp suy nghĩ của mình.",
+"D": "Xác minh thông tin trước.",
+"E": "Kiểm tra lỗ hổng hệ thống tạo ra tố cáo."
+}
+},
+{
+"id": 12,
+"case": "CASE 12",
+"question": "Một nhân viên xuất sắc xin nghỉ việc.",
+"options": {
+"A": "Nói điều giúp giữ hình ảnh quản lý.",
+"B": "Tức giận vì bị động.",
+"C": "Tin rằng nhân viên thiếu trung thành.",
+"D": "Tìm hiểu nguyên nhân thực tế.",
+"E": "Đánh giá nguyên nhân hệ thống dẫn đến nghỉ việc."
+}
+},
+{
+"id": 13,
+"case": "CASE 13",
+"question": "Báo chí đưa tin tiêu cực về công ty.",
+"options": {
+"A": "Chọn phản hồi đẹp nhất.",
+"B": "Phản ứng ngay.",
+"C": "Tin theo nhận định ban đầu.",
+"D": "Kiểm tra nguồn và dữ liệu.",
+"E": "Đánh giá tác động đến toàn bộ hệ sinh thái thương hiệu."
+}
+},
+{
+"id": 14,
+"case": "CASE 14",
+"question": "Một đối tác hứa lợi nhuận rất cao.",
+"options": {
+"A": "Chọn câu trả lời khôn ngoan nhất.",
+"B": "Hào hứng tham gia ngay.",
+"C": "Tin vì từng gặp trường hợp tương tự.",
+"D": "Kiểm tra dữ liệu đầu tư.",
+"E": "Đánh giá tính bền vững của mô hình."
+}
+},
+{
+"id": 15,
+"case": "CASE 15",
+"question": "Khách hàng VIP yêu cầu ngoại lệ quy trình.",
+"options": {
+"A": "Làm điều giúp được đánh giá cao.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng khách hàng luôn đúng.",
+"D": "Kiểm tra ảnh hưởng trước khi quyết định.",
+"E": "Đánh giá tác động lên toàn hệ thống quản trị."
+}
+},
+{
+"id": 16,
+"case": "CASE 16",
+"question": "CEO yêu cầu hoàn thành dự án sớm hơn 50%.",
+"options": {
+"A": "Chọn đáp án được kỳ vọng.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng sẽ có cách giải quyết.",
+"D": "Đánh giá nguồn lực hiện có.",
+"E": "Phân tích tác động tới toàn bộ lifecycle dự án."
+}
+},
+{
+"id": 17,
+"case": "CASE 17",
+"question": "Nhân viên báo cáo số liệu bất thường.",
+"options": {
+"A": "Chọn cách phản hồi chuẩn mực.",
+"B": "Cho rằng có sai sót ngay.",
+"C": "Tin vào kinh nghiệm cá nhân.",
+"D": "Kiểm tra dữ liệu gốc.",
+"E": "Đánh giá hệ thống thu thập dữ liệu."
+}
+},
+{
+"id": 18,
+"case": "CASE 18",
+"question": "Một đồng nghiệp được thăng chức thay vì bạn.",
+"options": {
+"A": "Phản ứng theo điều xã hội mong đợi.",
+"B": "Khó chịu ngay lập tức.",
+"C": "Tin rằng quyết định không công bằng.",
+"D": "Tìm hiểu tiêu chí bổ nhiệm.",
+"E": "Phân tích cơ chế đánh giá nhân sự."
+}
+},
+{
+"id": 19,
+"case": "CASE 19",
+"question": "Xuất hiện tin đồn sáp nhập công ty.",
+"options": {
+"A": "Chọn câu trả lời khôn ngoan.",
+"B": "Lo lắng ngay.",
+"C": "Tin theo thông tin đang lan truyền.",
+"D": "Chờ dữ liệu chính thức.",
+"E": "Đánh giá các kịch bản vận hành có thể xảy ra."
+}
+},
+{
+"id": 20,
+"case": "CASE 20",
+"question": "Khách hàng hủy đơn hàng lớn.",
+"options": {
+"A": "Chọn phản ứng được đánh giá cao.",
+"B": "Phản ứng cảm xúc.",
+"C": "Tin rằng khách hàng thay đổi thất thường.",
+"D": "Tìm nguyên nhân cụ thể.",
+"E": "Phân tích toàn bộ hành trình khách hàng."
+}
+},
+{
+"id": 21,
+"case": "CASE 21",
+"question": "Bạn được giao nhiệm vụ ngoài chuyên môn.",
+"options": {
+"A": "Chọn đáp án an toàn.",
+"B": "Từ chối ngay.",
+"C": "Tin rằng mình không phù hợp.",
+"D": "Tìm hiểu yêu cầu nhiệm vụ.",
+"E": "Đánh giá vai trò nhiệm vụ trong toàn bộ tổ chức."
+}
+},
+{
+"id": 22,
+"case": "CASE 22",
+"question": "Một nhân viên mắc lỗi lần đầu.",
+"options": {
+"A": "Chọn cách xử lý được đánh giá tốt.",
+"B": "Khiển trách ngay.",
+"C": "Tin rằng người đó bất cẩn.",
+"D": "Tìm nguyên nhân.",
+"E": "Đánh giá cơ chế phòng ngừa lỗi."
+}
+},
+{
+"id": 23,
+"case": "CASE 23",
+"question": "Đối thủ giảm giá mạnh.",
+"options": {
+"A": "Chọn câu trả lời chuyên nghiệp.",
+"B": "Giảm giá ngay lập tức.",
+"C": "Tin rằng phải đáp trả tương tự.",
+"D": "Phân tích dữ liệu thị trường.",
+"E": "Đánh giá lại chiến lược cạnh tranh."
+}
+},
+{
+"id": 24,
+"case": "CASE 24",
+"question": "Khách hàng yêu cầu tính năng mới.",
+"options": {
+"A": "Trả lời theo hướng làm hài lòng.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng nhu cầu này rất quan trọng.",
+"D": "Xác minh nhu cầu thực tế.",
+"E": "Đánh giá tác động lên sản phẩm và hệ sinh thái."
+}
+},
+{
+"id": 25,
+"case": "CASE 25",
+"question": "Một quản lý cấp cao chỉ đạo trái quy trình.",
+"options": {
+"A": "Làm theo để giữ hình ảnh.",
+"B": "Chấp nhận ngay.",
+"C": "Tin rằng cấp trên luôn đúng.",
+"D": "Đối chiếu với quy định.",
+"E": "Đánh giá tác động tới hệ thống quản trị."
+}
+},
+{
+"id": 26,
+"case": "CASE 26",
+"question": "Xuất hiện lỗi bảo mật dữ liệu.",
+"options": {
+"A": "Chọn phản ứng đẹp nhất.",
+"B": "Khóa hệ thống ngay.",
+"C": "Tin rằng lỗi do nhân viên.",
+"D": "Điều tra nguyên nhân.",
+"E": "Đánh giá toàn bộ kiến trúc bảo mật."
+}
+},
+{
+"id": 27,
+"case": "CASE 27",
+"question": "Một nhân viên giỏi nhưng khó hợp tác.",
+"options": {
+"A": "Chọn phương án được mong đợi.",
+"B": "Loại bỏ ngay.",
+"C": "Tin rằng kỹ năng quan trọng hơn hợp tác.",
+"D": "Đánh giá dữ liệu hiệu suất.",
+"E": "Phân tích ảnh hưởng lên hệ sinh thái đội nhóm."
+}
+},
+{
+"id": 28,
+"case": "CASE 28",
+"question": "Bạn phát hiện số liệu KPI bất thường.",
+"options": {
+"A": "Chọn câu trả lời hợp lý nhất.",
+"B": "Quy lỗi ngay.",
+"C": "Tin vào trực giác.",
+"D": "Kiểm tra dữ liệu.",
+"E": "Đánh giá hệ thống KPI."
+}
+},
+{
+"id": 29,
+"case": "CASE 29",
+"question": "Khách hàng khiếu nại công khai trên mạng.",
+"options": {
+"A": "Trả lời để giữ hình ảnh.",
+"B": "Tranh luận ngay.",
+"C": "Tin rằng khách hàng đang cố tình.",
+"D": "Thu thập dữ liệu vụ việc.",
+"E": "Đánh giá tác động truyền thông dài hạn."
+}
+},
+{
+"id": 30,
+"case": "CASE 30",
+"question": "Doanh nghiệp chuẩn bị mở chi nhánh mới.",
+"options": {
+"A": "Chọn câu trả lời lãnh đạo muốn nghe.",
+"B": "Hào hứng ngay.",
+"C": "Tin rằng mở rộng luôn tốt.",
+"D": "Phân tích dữ liệu thị trường.",
+"E": "Đánh giá năng lực hệ thống hỗ trợ mở rộng."
+}
+},
+{
+"id": 31,
+"case": "CASE 31",
+"question": "Bạn nhận được lời đề nghị hoa hồng riêng.",
+"options": {
+"A": "Chọn câu trả lời đạo đức nhất.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng ai cũng làm vậy.",
+"D": "Đánh giá tính hợp lệ.",
+"E": "Đánh giá ảnh hưởng tới toàn hệ thống trách nhiệm."
+}
+},
+{
+"id": 32,
+"case": "CASE 32",
+"question": "Nhân viên đề xuất thay đổi quy trình.",
+"options": {
+"A": "Chọn phương án tiến bộ nhất.",
+"B": "Từ chối ngay.",
+"C": "Tin rằng quy trình cũ luôn tốt hơn.",
+"D": "Phân tích đề xuất.",
+"E": "Đánh giá tác động hệ thống."
+}
+},
+{
+"id": 33,
+"case": "CASE 33",
+"question": "Một khách hàng lớn yêu cầu đặc quyền.",
+"options": {
+"A": "Chọn cách ứng xử đẹp.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng khách hàng lớn luôn đúng.",
+"D": "Đánh giá dữ liệu kinh doanh.",
+"E": "Đánh giá công bằng hệ thống."
+}
+},
+{
+"id": 34,
+"case": "CASE 34",
+"question": "Có tin đồn về khủng hoảng kinh tế.",
+"options": {
+"A": "Chọn phản ứng khôn ngoan.",
+"B": "Hoảng sợ ngay.",
+"C": "Tin theo đám đông.",
+"D": "Kiểm tra dữ liệu kinh tế.",
+"E": "Đánh giá nhiều kịch bản vận hành."
+}
+},
+{
+"id": 35,
+"case": "CASE 35",
+"question": "Một sản phẩm mới thất bại.",
+"options": {
+"A": "Chọn câu trả lời tích cực nhất.",
+"B": "Đổ lỗi ngay.",
+"C": "Tin rằng thị trường không phù hợp.",
+"D": "Phân tích nguyên nhân.",
+"E": "Đánh giá toàn bộ chuỗi phát triển sản phẩm."
+}
+},
+{
+"id": 36,
+"case": "CASE 36",
+"question": "Đối thủ tung công nghệ mới.",
+"options": {
+"A": "Chọn phương án gây ấn tượng.",
+"B": "Phản ứng tức thì.",
+"C": "Tin rằng phải bắt chước.",
+"D": "Đánh giá dữ liệu thị trường.",
+"E": "Phân tích tác động hệ sinh thái ngành."
+}
+},
+{
+"id": 37,
+"case": "CASE 37",
+"question": "Bạn nhận được đánh giá hiệu suất thấp.",
+"options": {
+"A": "Chọn phản ứng đúng chuẩn.",
+"B": "Khó chịu ngay.",
+"C": "Tin rằng đánh giá không công bằng.",
+"D": "Kiểm tra dữ liệu đánh giá.",
+"E": "Đánh giá cơ chế đánh giá hiệu suất."
+}
+},
+{
+"id": 38,
+"case": "CASE 38",
+"question": "Khách hàng muốn thay đổi hợp đồng phút cuối.",
+"options": {
+"A": "Chọn phương án mềm mỏng.",
+"B": "Đồng ý hoặc từ chối ngay.",
+"C": "Tin theo cảm nhận ban đầu.",
+"D": "Kiểm tra điều khoản.",
+"E": "Đánh giá ảnh hưởng pháp lý và vận hành."
+}
+},
+{
+"id": 39,
+"case": "CASE 39",
+"question": "Xuất hiện công nghệ AI mới.",
+"options": {
+"A": "Chọn quan điểm thời thượng.",
+"B": "Lo lắng ngay.",
+"C": "Tin rằng AI sẽ thay thế tất cả.",
+"D": "Phân tích dữ liệu thực tế.",
+"E": "Đánh giá tác động dài hạn lên hệ thống nghề nghiệp."
+}
+},
+{
+"id": 40,
+"case": "CASE 40",
+"question": "Một nhân viên liên tục đạt KPI cao.",
+"options": {
+"A": "Chọn cách nhìn tích cực nhất.",
+"B": "Khen thưởng ngay.",
+"C": "Tin rằng nhân viên rất giỏi.",
+"D": "Kiểm tra dữ liệu hiệu suất.",
+"E": "Đánh giá tính bền vững của kết quả."
+}
+},
+{
+"id": 41,
+"case": "CASE 41",
+"question": "Bạn được giao ngân sách lớn.",
+"options": {
+"A": "Chọn phương án được kỳ vọng.",
+"B": "Chi tiêu ngay.",
+"C": "Tin vào kinh nghiệm cá nhân.",
+"D": "Phân tích dữ liệu tài chính.",
+"E": "Đánh giá tác động hệ thống."
+}
+},
+{
+"id": 42,
+"case": "CASE 42",
+"question": "Một quy định mới được ban hành.",
+"options": {
+"A": "Chọn phản ứng chuẩn mực.",
+"B": "Chấp nhận ngay.",
+"C": "Tin rằng quy định luôn đúng.",
+"D": "Đọc và phân tích nội dung.",
+"E": "Đánh giá tác động lên toàn bộ quy trình."
+}
+},
+{
+"id": 43,
+"case": "CASE 43",
+"question": "Khách hàng đề nghị bỏ qua thủ tục.",
+"options": {
+"A": "Chọn phương án ngoại giao.",
+"B": "Đồng ý ngay.",
+"C": "Tin rằng linh hoạt là tốt.",
+"D": "Đánh giá rủi ro.",
+"E": "Đánh giá tác động lên hệ thống kiểm soát."
+}
+},
+{
+"id": 44,
+"case": "CASE 44",
+"question": "Một dự án đang vượt ngân sách.",
+"options": {
+"A": "Chọn câu trả lời đẹp nhất.",
+"B": "Cắt giảm ngay.",
+"C": "Tin rằng mọi thứ sẽ tự ổn.",
+"D": "Phân tích số liệu.",
+"E": "Đánh giá nguyên nhân hệ thống."
+}
+},
+{
+"id": 45,
+"case": "CASE 45",
+"question": "Bạn phát hiện xung đột lợi ích.",
+"options": {
+"A": "Chọn cách xử lý đúng hình ảnh.",
+"B": "Phản ứng ngay.",
+"C": "Tin rằng không nghiêm trọng.",
+"D": "Kiểm tra bằng chứng.",
+"E": "Đánh giá tác động tới tính minh bạch."
+}
+},
+{
+"id": 46,
+"case": "CASE 46",
+"question": "Đội nhóm xảy ra mâu thuẫn.",
+"options": {
+"A": "Chọn phản ứng xã hội mong đợi.",
+"B": "Can thiệp ngay.",
+"C": "Tin theo người mình quen biết.",
+"D": "Thu thập dữ liệu từ nhiều phía.",
+"E": "Đánh giá nguyên nhân hệ thống."
+}
+},
+{
+"id": 47,
+"case": "CASE 47",
+"question": "Công ty mất khách hàng lớn.",
+"options": {
+"A": "Chọn câu trả lời tích cực.",
+"B": "Lo lắng ngay.",
+"C": "Tin rằng thị trường thay đổi.",
+"D": "Phân tích dữ liệu khách hàng.",
+"E": "Đánh giá toàn bộ hành trình khách hàng."
+}
+},
+{
+"id": 48,
+"case": "CASE 48",
+"question": "Một công nghệ cũ sắp bị thay thế.",
+"options": {
+"A": "Chọn quan điểm hiện đại nhất.",
+"B": "Chống đối ngay.",
+"C": "Tin rằng công nghệ cũ vẫn đủ tốt.",
+"D": "Đánh giá dữ liệu thực tế.",
+"E": "Phân tích tác động chuyển đổi hệ thống."
+}
+},
+{
+"id": 49,
+"case": "CASE 49",
+"question": "Nhân viên đề nghị làm việc từ xa.",
+"options": {
+"A": "Chọn đáp án được yêu thích.",
+"B": "Đồng ý hoặc từ chối ngay.",
+"C": "Tin vào kinh nghiệm cá nhân.",
+"D": "Đánh giá dữ liệu hiệu suất.",
+"E": "Đánh giá ảnh hưởng tới hệ sinh thái làm việc."
+}
+},
+{
+"id": 50,
+"case": "CASE 50",
+"question": "Doanh nghiệp đứng trước cơ hội mở rộng quốc tế.",
+"options": {
+"A": "Chọn câu trả lời thể hiện tầm nhìn.",
+"B": "Hào hứng ngay.",
+"C": "Tin rằng cơ hội không thể bỏ lỡ.",
+"D": "Phân tích dữ liệu thị trường.",
+"E": "Đánh giá toàn bộ hệ sinh thái mở rộng toàn cầu."
+}
+}
+]
